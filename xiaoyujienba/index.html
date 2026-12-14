@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小鱼姐nba免费直播在线观看_NBA赛事在线观赛指南_篮球直播观看攻略</title>
+<meta name="description" content="小鱼姐nba免费直播在线观看频道，提供NBA常规赛与季后赛在线观赛指引、赛程速览、球队动态解读与观赛技巧，帮你轻松找到每场比赛的观看入口。">
+<meta name="keywords" content="小鱼姐nba免费直播在线观看,NBA直播,在线观赛,篮球赛事">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1a4fd6;
+  --brand-deep:#0e2f8a;
+  --accent:#ff6a2b;
+  --ink:#16202e;
+  --ink-soft:#4a5a70;
+  --line:#e2e8f2;
+  --bg:#f4f7fd;
+  --card:#ffffff;
+  --ok:#12a05c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,50,110,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,1.05vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.btn{
+  display:inline-block;padding:.72em 1.5em;border-radius:999px;font-weight:700;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 8px 18px rgba(26,79,214,.28)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.btn.ghost:hover{background:#eaf0ff;color:var(--brand-deep)}
+
+/* ===== 顶部导航 ===== */
+header.site-head{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.4px}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 38px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:900;
+}
+.nav-links{display:flex;gap:1.35rem;font-size:.94rem;font-weight:600;color:var(--ink-soft)}
+.nav-links a{position:relative;padding:.25rem 0}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);
+  transition:width .25s;
+}
+.nav-links a:hover{color:var(--brand)}
+.nav-links a:hover::after{width:100%}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.mobile-menu{display:none;flex-direction:column;border-top:1px solid var(--line);padding:.5rem 0 .9rem}
+.mobile-menu a{padding:.65rem .2rem;border-bottom:1px dashed var(--line);font-weight:600;color:var(--ink-soft)}
+.mobile-menu.open{display:flex}
+
+/* ===== 英雄区 ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0b1f4d 0%,#123a9e 55%,#1a4fd6 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-25%;width:48vw;height:48vw;
+  background:radial-gradient(circle,rgba(255,106,43,.38),transparent 65%);
+  border-radius:50%;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:3.6rem 0 3.2rem}
+.hero h1{font-size:clamp(1.6rem,3.1vw,2.55rem);line-height:1.3;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd2b8}
+.hero p.lead{margin-top:1rem;color:#d7e2ff;max-width:38rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.3rem}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3em .85em;border-radius:999px;font-size:.82rem;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+.hero-cta .btn.ghost{color:#fff;border-color:rgba(255,255,255,.7)}
+.hero-cta .btn.ghost:hover{background:rgba(255,255,255,.15);color:#fff}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);border:3px solid rgba(255,255,255,.2)}
+
+/* ===== 通用板块 ===== */
+section.block{padding:3.2rem 0}
+.sec-head{max-width:44rem;margin-bottom:1.9rem}
+.sec-head .eyebrow{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:2px}
+.sec-head h2{font-size:clamp(1.35rem,2.2vw,1.9rem);margin-top:.25rem;color:var(--brand-deep)}
+.sec-head p{color:var(--ink-soft);margin-top:.55rem}
+
+/* 数据条 */
+.stats{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:1.4rem 1.2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:-2.4rem;position:relative;z-index:5}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(20,50,110,.04);
+  transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d8f5}
+.card .thumb{aspect-ratio:16/9;overflow:hidden;background:#dde6f7}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);background:#eaf0ff;padding:.18em .7em;border-radius:999px;align-self:flex-start}
+.card h3{font-size:1.06rem;line-height:1.5}
+.card p{font-size:.9rem;color:var(--ink-soft)}
+.card .meta{margin-top:auto;display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:#7b8aa1;padding-top:.5rem;border-top:1px dashed var(--line)}
+
+/* 赛程列表 */
+.schedule{background:#fff;border-radius:var(--radius);border:1px solid var(--line);overflow:hidden}
+.sch-row{
+  display:grid;grid-template-columns:110px 1fr auto;gap:.9rem;align-items:center;
+  padding:.95rem 1.15rem;border-bottom:1px solid var(--line);font-size:.94rem;transition:background .2s;
+}
+.sch-row:last-child{border-bottom:0}
+.sch-row:hover{background:#f6f9ff}
+.sch-time{font-weight:800;color:var(--brand);font-size:.9rem}
+.sch-teams{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;color:var(--ink)}
+.sch-teams b{font-weight:700}
+.sch-state{font-size:.78rem;padding:.22em .8em;border-radius:999px;background:#eaf0ff;color:var(--brand);font-weight:700;white-space:nowrap}
+.sch-state.live{background:#ffe9df;color:#c2410c}
+.sch-state.done{background:#e7f6ee;color:var(--ok)}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42em 1.05em;border-radius:999px;font-size:.86rem;font-weight:700;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(26,79,214,.25)}
+.search-box{position:relative;max-width:24rem;margin-bottom:1.2rem}
+.search-box input{
+  width:100%;padding:.75rem 1rem .75rem 2.6rem;border-radius:999px;border:1.5px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:0;border-color:var(--brand);box-shadow:0 0 0 3px rgba(26,79,214,.14)}
+.search-box::before{content:"🔍";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.7}
+.empty-tip{display:none;padding:1.2rem;text-align:center;color:var(--ink-soft);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+.empty-tip.show{display:block}
+
+/* 文章区 */
+.article-wrap{display:grid;grid-template-columns:1.6fr .8fr;gap:2rem;align-items:start}
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.7rem 1.6rem;box-shadow:0 2px 10px rgba(20,50,110,.04)}
+.prose h2{font-size:1.35rem;color:var(--brand-deep);margin-bottom:.8rem}
+.prose h3{font-size:1.08rem;margin:1.4rem 0 .45rem;color:var(--brand)}
+.prose p{margin-bottom:.9rem;color:#33404f}
+.prose ul{padding-left:1.2rem;margin-bottom:.9rem;color:#33404f}
+.prose li{margin-bottom:.4rem}
+.aside{display:flex;flex-direction:column;gap:1.2rem}
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.15rem;box-shadow:0 2px 10px rgba(20,50,110,.04)}
+.aside-card h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.7rem}
+.aside-card ol{padding-left:1.15rem;font-size:.9rem;color:var(--ink-soft)}
+.aside-card ol li{margin-bottom:.45rem}
+
+/* 互动工具条 */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.tool-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1.5px solid var(--line);
+  background:#fff;padding:.5em 1em;border-radius:999px;font-size:.88rem;font-weight:700;
+  color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.tool-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tool-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.tool-btn.liked{background:#fff1ea;border-color:var(--accent);color:#c2410c}
+.tool-btn.faved{background:#eaf0ff;border-color:var(--brand);color:var(--brand)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q span.ic{color:var(--brand);font-weight:900;transition:transform .25s}
+.faq-item.open .faq-q span.ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.92rem}
+.faq-a p{padding:0 1.2rem 1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* 订阅/CTA */
+.cta-strip{
+  background:linear-gradient(120deg,#0e2f8a,#1a4fd6 60%,#2a68f0);
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;display:grid;
+  grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta-strip h2{font-size:clamp(1.2rem,2.1vw,1.7rem);margin-bottom:.5rem}
+.cta-strip p{color:#d6e2ff;font-size:.94rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 11rem;padding:.8rem 1rem;border-radius:999px;border:0;font-size:.94rem;
+}
+.cta-form input:focus{outline:3px solid var(--accent)}
+.cta-form button{background:var(--accent);color:#fff}
+.cta-form button:hover{background:#e2551a}
+.form-msg{font-size:.85rem;margin-top:.6rem;color:#ffd8c6;min-height:1.2em}
+
+/* 页脚 */
+footer{background:#0b1730;color:#aebbd4;margin-top:3rem;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-grid h4{color:#fff;font-size:.96rem;margin-bottom:.7rem}
+.foot-grid p{font-size:.86rem;line-height:1.8}
+.foot-grid a{display:block;margin-bottom:.35rem;color:#aebbd4}
+.foot-grid a:hover{color:#fff}
+.copy{text-align:center;padding-top:1.1rem;font-size:.82rem;color:#7f8dab}
+
+/* 回到顶部 & Toast */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 22px rgba(26,79,214,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0b1730;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:90;white-space:nowrap;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0}
+  .hero-media{max-width:640px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .article-wrap{grid-template-columns:1fr}
+  .cta-strip{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:-1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-links{display:none}
+  .nav-toggle{display:block}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .sch-row{grid-template-columns:1fr;gap:.3rem;text-align:left}
+  .sch-state{justify-self:start}
+  .stats{grid-template-columns:1fr 1fr;gap:.8rem}
+  .prose{padding:1.2rem 1rem}
+  .hero-cta .btn{width:100%;text-align:center}
+  .foot-grid{grid-template-columns:1fr}
+  section.block{padding:2.3rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="小鱼姐nba免费直播在线观看 首页">
+      <span class="logo-mark" aria-hidden="true">小鱼</span>
+      小鱼姐nba免费直播在线观看
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#guide">观赛指南</a>
+      <a href="#schedule">赛程速览</a>
+      <a href="#picks">精选对决</a>
+      <a href="#insight">赛事解读</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu">菜单</button>
+  </div>
+  <nav class="wrap mobile-menu" id="mobileMenu" aria-label="移动端导航">
+    <a href="#guide">观赛指南</a>
+    <a href="#schedule">赛程速览</a>
+    <a href="#picks">精选对决</a>
+    <a href="#insight">赛事解读</a>
+    <a href="#faq">常见问题</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">小鱼姐nba免费直播在线观看<br><em>每晚一场，不错过任何一次绝杀</em></h1>
+        <p class="lead">这里是专注 NBA 在线观赛体验的内容站：从常规赛鏖战到季后赛抢七，我们把赛程、对阵看点、观看方式与赛场故事整理在一起，让你打开页面就能进入状态。小鱼姐nba免费直播在线观看，陪你把每一场比赛看明白。</p>
+        <div class="hero-tags" aria-label="频道标签">
+          <span>常规赛追踪</span>
+          <span>季后赛前瞻</span>
+          <span>球队动态</span>
+          <span>观赛攻略</span>
+          <span>球星数据</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn" href="#schedule">查看近期赛程</a>
+          <a class="btn ghost" href="#guide">了解观看方式</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=70" alt="室内篮球馆比赛现场，观众席与球场灯光" loading="eager" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" role="list" aria-label="频道数据概览">
+      <div class="stat" role="listitem"><b>1230</b><span>场常规赛赛季覆盖</span></div>
+      <div class="stat" role="listitem"><b>30</b><span>支球队动态跟进</span></div>
+      <div class="stat" role="listitem"><b>每日</b><span>赛前看点更新</span></div>
+      <div class="stat" role="listitem"><b>7×24</b><span>观赛问题答疑</span></div>
+    </div>
+  </div>
+
+  <!-- 观赛指南 -->
+  <section class="block" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">观赛指南</div>
+        <h2 id="guideTitle">小鱼姐nba免费直播在线观看：从找入口到看完整场</h2>
+        <p>很多球迷搜“小鱼姐nba免费直播在线观看”，真正想要的是一套不折腾的观赛流程。下面把常见的观看路径、时间安排与画质选择讲清楚。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=700&q=70" alt="篮球在木地板上弹起，比赛用球特写" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">入门路径</span>
+            <h3>赛前十五分钟进入直播间</h3>
+            <p>NBA 比赛多在上午或上午尾声开球，提前十五分钟进入直播间，可以避开临时卡顿，也能听完首发阵容与伤病名单的口播，对判断比赛走势很有帮助。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?auto=format&fit=crop&w=700&q=70" alt="球员在球场中央跳投，背景是观众席" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">画质选择</span>
+            <h3>网络不稳时优先保流畅</h3>
+            <p>移动网络观看建议锁定高清而非蓝光，尤其是在地铁与商场等信号波动环境；家里宽带观看则可以选择高码率画面，配合大屏投屏体验篮球场馆的现场气氛。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?auto=format&fit=crop&w=700&q=70" alt="篮球运动员在比赛中突破防守上篮" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">复盘方式</span>
+            <h3>赛后回看抓三个关键回合</h3>
+            <p>时间紧张时不必看满全场，回看末节最后五分钟、双方各自的关键暂停回合，以及主教练的换人调整，就能覆盖一场 NBA 比赛绝大部分胜负逻辑。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛程速览 -->
+  <section class="block" id="schedule" aria-labelledby="schTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">赛程速览</div>
+        <h2 id="schTitle">近期值得蹲守的 NBA 对阵</h2>
+        <p>按日期整理的重点场次，包含分区强强对话与背靠背作战。点击筛选标签可只看某一类比赛。</p>
+      </div>
+      <div class="filters" role="group" aria-label="赛程筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="focus">焦点战</button>
+        <button class="chip" data-filter="east">东部</button>
+        <button class="chip" data-filter="west">西部</button>
+        <button class="chip" data-filter="b2b">背靠背</button>
+      </div>
+      <div class="schedule" id="scheduleList">
+        <div class="sch-row" data-cat="focus west">
+          <div class="sch-time">12-05 09:30</div>
+          <div class="sch-teams"><b>洛杉矶湖人</b> VS <b>丹佛掘金</b>　西部内线对抗，篮板保护决定节奏</div>
+          <div class="sch-state">待开赛</div>
+        </div>
+        <div class="sch-row" data-cat="focus east">
+          <div class="sch-time">12-06 08:00</div>
+          <div class="sch-teams"><b>波士顿凯尔特人</b> VS <b>密尔沃基雄鹿</b>　东部强强对话，外线火力对轰</div>
+          <div class="sch-state">待开赛</div>
+        </div>
+        <div class="sch-row" data-cat="west b2b">
+          <div class="sch-time">12-07 11:00</div>
+          <div class="sch-teams"><b>金州勇士</b> VS <b>菲尼克斯太阳</b>　背靠背第二场，轮换深度受考验</div>
+          <div class="sch-state">待开赛</div>
+        </div>
+        <div class="sch-row" data-cat="east">
+          <div class="sch-time">12-08 08:30</div>
+          <div class="sch-teams"><b>纽约尼克斯</b> VS <b>费城76人</b>　麦迪逊广场花园的防守强度</div>
+          <div class="sch-state">待开赛</div>
+        </div>
+        <div class="sch-row" data-cat="focus west">
+          <div class="sch-time">12-09 10:00</div>
+          <div class="sch-teams"><b>俄克拉荷马城雷霆</b> VS <b>达拉斯独行侠</b>　年轻核心与关键球高手的较量</div>
+          <div class="sch-state">待开赛</div>
+        </div>
+        <div class="sch-row" data-cat="east b2b">
+          <div class="sch-time">12-10 09:00</div>
+          <div class="sch-teams"><b>迈阿密热火</b> VS <b>克利夫兰骑士</b>　背靠背作战，体能与替补得分是关键</div>
+          <div class="sch-state">待开赛</div>
+        </div>
+      </div>
+      <div class="empty-tip" id="emptyTip">当前筛选下暂无场次，试试切换其他分类。</div>
+    </div>
+  </section>
+
+  <!-- 精选对决 -->
+  <section class="block" id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">精选对决</div>
+        <h2 id="picksTitle">三场被反复回看的较量</h2>
+        <p>不是每一场常规赛都能留下名字，但总有一些夜晚值得球迷存进收藏夹。以下对局的看点与观赛提示由频道编辑部整理。</p>
+      </div>
+      <div class="search-box">
+        <input type="search" id="pickSearch" placeholder="搜索球队或关键词，例如：勇士" aria-label="搜索精选对决">
+      </div>
+      <div class="grid grid-3" id="pickGrid">
+        <article class="card" data-name="湖人 掘金 西部 内线">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=700&q=70" alt="两名篮球运动员在篮下争抢篮板球" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">内线对抗</span>
+            <h3>湖人 vs 掘金：禁区里的耐心博弈</h3>
+            <p>两队都习惯从低位发起进攻，谁能更早制造对方内线犯规，谁就能在第四节掌握节奏。观看时不妨留意双方对高位策应的协防速度，这往往决定比分能否拉开。</p>
+            <div class="meta"><span>编辑推荐</span><span>· 约 2 小时</span></div>
+          </div>
+        </article>
+        <article class="card" data-name="凯尔特人 雄鹿 东部 三分">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518063319789-7217e6706b04?auto=format&fit=crop&w=700&q=70" alt="篮球比赛中的三分线外出手瞬间" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">外线火力</span>
+            <h3>凯尔特人 vs 雄鹿：三分雨与转换快攻</h3>
+            <p>这是一场谁先跑起来谁占优的比赛。凯尔特人的五外站位拉开空间，雄鹿则依赖转换中的身体优势。观赛时注意首节的三分命中率，往往预示整场攻防倾向。</p>
+            <div class="meta"><span>东部焦点</span><span>· 约 2 小时</span></div>
+          </div>
+        </article>
+        <article class="card" data-name="勇士 太阳 背靠背 轮换">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1627627256672-027a4613d028?auto=format&fit=crop&w=700&q=70" alt="篮球教练在场边布置战术，球员围坐倾听" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="tag">轮换考验</span>
+            <h3>勇士 vs 太阳：背靠背的体力账本</h3>
+            <p>背靠背第二场通常会出现投篮手感下滑与防守轮转变慢，替补席的得分贡献被放大。看这类比赛，第三节的轮换时段最能看出教练组的取舍。</p>
+            <div class="meta"><span>赛程观察</span><span>· 约 2 小时</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="pickEmpty">没有匹配的对决，换个关键词试试，比如球队简称。</div>
+    </div>
+  </section>
+
+  <!-- 赛事解读 + 侧栏 -->
+  <section class="block" id="insight" aria-labelledby="insightTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">赛事解读</div>
+        <h2 id="insightTitle">把一场球看明白：节奏、对位与关键球</h2>
+      </div>
+      <div class="article-wrap">
+        <article class="prose">
+          <h2>观赛之前，先看懂这三层逻辑</h2>
+          <p>小鱼姐nba免费直播在线观看并不只是“找到画面”这么简单。真正让人看得过瘾的，是理解比赛为什么会朝某个方向发展。一支球队的胜负，常常在开场跳球后的三分钟内就埋下线索：他们选择用挡拆逼出换防，还是用阵地站位寻找错位；他们愿意把节奏推到百回合以上，还是把比赛拖进半场磨阵。</p>
+          <h3>第一层：节奏控制权</h3>
+          <p>节奏快的球队喜欢在抢下防守篮板后八秒内完成出手，用连续转换压垮对手的退防纪律。节奏慢的球队则更看重每一次进攻的落位质量，宁可消耗二十秒也要找到错位。观看时注意一个细节——当比分接近时，哪一方主动叫暂停把节奏按下来，通常说明他们更相信自己的半场执行。</p>
+          <h3>第二层：对位与错位</h3>
+          <p>现代 NBA 的防守大量使用换防，于是“谁能稳定制造错位”成为关键。掩护后的错位单打、无球端的背身要位、以及底角射手牵制防守重心的能力，都会影响一支球队的进攻效率。看球时可以专门盯住弱侧，很多时候决定比赛的不是持球人，而是那个悄悄切入底线的角色球员。</p>
+          <h3>第三层：关键球的心理与选择</h3>
+          <p>最后两分钟，战术板上画的往往只剩两三种选择。关键球高手会在防守收缩的瞬间做出判断，而年轻球员更容易在压力下选择难度更高的出手。这也是为什么很多球迷会在赛后反复回看末节片段——那几回合里的选择，比整场的数据更能说明一支球队成熟与否。</p>
+          <ul>
+            <li>关注赛前伤病名单：主力缺阵会改变整场的轮换结构。</li>
+            <li>留意首节犯规数：早早陷入犯规麻烦的内线会让防守策略被迫调整。</li>
+            <li>看第三节前六分钟：这通常是双方教练组中场调整的检验时刻。</li>
+            <li>记录关键暂停后的第一次进攻：往往能看出球队真正的首选战术。</li>
+          </ul>
+          <p>把这些维度记住之后，再看小鱼姐nba免费直播在线观看的每一场对决，你会发现画面之外的信息同样丰富：替补席的情绪、教练的手势、球员之间的沟通，都是比赛的一部分。</p>
+          <div class="tools" aria-label="文章互动">
+            <button class="tool-btn" id="likeBtn">👍 点赞 <span id="likeCount">128</span></button>
+            <button class="tool-btn" id="favBtn">☆ 收藏本文</button>
+            <button class="tool-btn" id="copyBtn">🔗 复制链接</button>
+            <button class="tool-btn" id="shareBtn">📢 分享提示</button>
+          </div>
+        </article>
+        <aside class="aside" aria-label="侧栏推荐">
+          <div class="aside-card">
+            <h3>本周观赛提醒</h3>
+            <ol>
+              <li>12-05 西部内线对决，注意篮板球争夺。</li>
+              <li>12-06 东部强强对话，外线手感或成胜负手。</li>
+              <li>12-07 背靠背场次，替补得分贡献值得关注。</li>
+              <li>12-09 年轻核心对关键球高手的正面对话。</li>
+            </ol>
+          </div>
+          <div class="aside-card">
+            <h3>观赛小贴士</h3>
+            <p style="font-size:.9rem;color:var(--ink-soft)">直播链接请以官方赛事日历为准，避免通过来源不明的页面跳转；若画质卡顿，优先切换清晰度而非反复刷新，能更快恢复稳定播放。</p>
+          </div>
+          <div class="aside-card">
+            <h3>球迷常用搜索</h3>
+            <p style="font-size:.9rem;color:var(--ink-soft)">NBA 今日赛程、季后赛对阵、球队伤病报告、球员数据排行、经典比赛回看。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">常见问题</div>
+        <h2 id="faqTitle">关于在线观赛，球迷最常问的几件事</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小鱼姐nba免费直播在线观看一般什么时候更新赛程？<span class="ic">+</span></button>
+          <div class="faq-a"><p>赛程通常随联盟官方日历同步，常规赛阶段每天上午开赛前更新当日对阵与开球时间，遇到全国直播场次或背靠背安排会额外标注提醒。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看时画面卡顿该怎么处理？<span class="ic">+</span></button>
+          <div class="faq-a"><p>先降低清晰度，再检查当前网络是否在下载大文件；使用移动网络时可切换到信号更稳定的位置。不要频繁刷新页面，容易打断缓冲。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">错过直播还能看回放吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>多数重点场次在赛后会有集锦与关键回合回看。时间有限的话，建议优先看末节五分钟以及双方最后一次暂停后的战术执行。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速判断一场比赛值不值得看？<span class="ic">+</span></button>
+          <div class="faq-a"><p>看三个指标：两队近期战绩是否接近、是否有主力复出或轮休、以及双方上一次交手的比分差。差距小的对局通常更值得蹲守。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 CTA -->
+  <section class="block" id="subscribe" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="cta-strip">
+        <div>
+          <h2 id="subTitle">订阅每日观赛提醒</h2>
+          <p>留下邮箱，获取小鱼姐nba免费直播在线观看频道的当日赛程摘要与焦点战提示，省去反复查找的时间。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn" type="submit">订阅</button>
+          </form>
+          <div class="form-msg" id="formMsg" role="status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>小鱼姐nba免费直播在线观看</h4>
+        <p>专注 NBA 在线观赛体验的内容频道，提供赛程速览、对阵看点、观赛指南与赛事解读，帮助球迷把每一场比赛看得更明白。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <a href="#guide">观赛指南</a>
+        <a href="#schedule">赛程速览</a>
+        <a href="#picks">精选对决</a>
+        <a href="#insight">赛事解读</a>
+      </div>
+      <div>
+        <h4>观赛提示</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#subscribe">订阅提醒</a>
+        <a href="#top">返回顶部</a>
+      </div>
+    </div>
+    <div class="copy">© 2026 小鱼姐nba免费直播在线观看频道 · 内容仅供观赛参考，赛事安排以官方发布为准</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航 */
+  var navToggle=document.getElementById('navToggle');
+  var mobileMenu=document.getElementById('mobileMenu');
+  navToggle.addEventListener('click',function(){
+    var open=mobileMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mobileMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 赛程筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var rows=document.querySelectorAll('#scheduleList .sch-row');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.dataset.filter;
+      var visible=0;
+      rows.forEach(function(row){
+        var hit=f==='all'||row.dataset.cat.indexOf(f)>-1;
+        row.style.display=hit?'':'none';
+        if(hit)visible++;
+      });
+      emptyTip.classList.toggle('show',visible===0);
+    });
+  });
+
+  /* 精选对决搜索 */
+  var pickSearch=document.getElementById('pickSearch');
+  var pickCards=document.querySelectorAll('#pickGrid .card');
+  var pickEmpty=document.getElementById('pickEmpty');
+  pickSearch.addEventListener('input',function(){
+    var q=pickSearch.value.trim().toLowerCase();
+    var visible=0;
+    pickCards.forEach(function(card){
+      var text=(card.dataset.name+' '+card.textContent).toLowerCase();
+      var hit=!q||text.indexOf(q)>-1;
+      card.style.display=hit?'':'none';
+      if(hit)visible++;
+    });
+    pickEmpty.classList.toggle('show',visible===0);
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var liked=likeBtn.classList.toggle('liked');
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    showToast(liked?'已点赞，感谢支持':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var faved=favBtn.classList.toggle('faved');
+    favBtn.textContent=faved?'★ 已收藏':'☆ 收藏本文';
+    showToast(faved?'已加入收藏夹':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('可分享到球迷群，一起蹲守焦点战');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  var formMsg=document.getElementById('formMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=subEmail.value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent='请输入有效的邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent='订阅成功，明日赛程摘要将发送至 '+v;
+    subEmail.value='';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小鱼姐nba免费直播在线观看",
+  "url":"https://example.com/",
+  "description":"专注NBA在线观赛体验的内容频道，提供赛程速览、对阵看点、观赛指南与赛事解读。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"小鱼姐nba免费直播在线观看频道"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
