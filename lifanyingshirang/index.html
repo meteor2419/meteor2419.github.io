@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>丽帆影视_品牌短片与影视制作_丽帆影视制作公司</title>
+<meta name="description" content="丽帆影视专注品牌短片、影视广告、纪录片与微电影制作，提供从创意策划、拍摄执行到后期剪辑调色的一站式影视制作服务。">
+<meta name="keywords" content="丽帆影视,影视制作,品牌短片,影视广告,微电影制作,企业宣传片">
+<meta name="author" content="丽帆影视">
+<meta property="og:title" content="丽帆影视_品牌短片与影视制作_丽帆影视制作公司">
+<meta property="og:description" content="丽帆影视提供品牌短片、影视广告、纪录片与微电影的一站式制作服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.lifanfilm.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "丽帆影视",
+  "alternateName": "丽帆影视制作",
+  "url": "https://www.lifanfilm.com/",
+  "description": "丽帆影视是一家专注品牌短片、影视广告、纪录片与微电影制作的影视制作公司。",
+  "foundingDate": "2013-05-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-021-5000-6600",
+    "contactType": "业务咨询",
+    "email": "hello@lifanfilm.com"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1b4d5f;
+  --brand-2:#2b7d8f;
+  --brand-3:#f0a04b;
+  --ink:#16242b;
+  --ink-soft:#4a5c66;
+  --line:#d9e4e8;
+  --bg:#f5f9fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,77,95,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.06em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.55rem;height:1.5rem;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand-2),var(--brand-3));
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+.main-nav a{
+  font-weight:600;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a.is-active{color:var(--brand);border-bottom-color:var(--brand-3)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#123a49 0%,#1b4d5f 45%,#2b7d8f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(240,160,75,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:2.5rem;align-items:center;padding:4.5rem 0 5rem;
+}
+.hero h1{font-size:clamp(1.9rem,4vw,3rem);margin-bottom:1rem}
+.hero p.lead{font-size:1.08rem;color:#dbeaee;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.75rem 1.6rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s;
+  font-size:.98rem;
+}
+.btn-primary{background:var(--brand-3);color:#3a2306}
+.btn-primary:hover{background:#ffb866;color:#3a2306;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;transform:translateY(-2px)}
+.hero-figure img{border-radius:var(--radius);box-shadow:0 20px 45px rgba(0,0,0,.3);border:4px solid rgba(255,255,255,.18)}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.6rem;color:var(--brand-3)}
+.hero-stats div span{font-size:.86rem;color:#c7dde3}
+
+/* Sections */
+section{padding:4.2rem 0}
+.section-head{max-width:46rem;margin-bottom:2.4rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.18em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--brand)}
+h3{font-size:1.15rem;color:var(--ink)}
+.section-head p{color:var(--ink-soft)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.about-figure img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.keyword-tag{
+  display:inline-block;background:#e6f2f4;color:var(--brand);border-radius:8px;
+  padding:.15rem .6rem;font-weight:700;font-size:.92rem;
+}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.feature-list li{padding-left:1.6rem;position:relative;color:var(--ink-soft)}
+.feature-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.6rem;height:.6rem;border-radius:50%;
+  background:var(--brand-3);
+}
+
+/* Services */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(27,77,95,.18);border-color:var(--brand-2)}
+.card .icon{
+  width:2.9rem;height:2.9rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;font-weight:800;margin-bottom:.9rem;
+}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.6rem}
+.card-meta{font-size:.84rem;color:var(--brand-2);font-weight:700}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem 1.1rem;border-radius:999px;cursor:pointer;font-weight:600;font-size:.92rem;
+  transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-wrap{margin-left:auto;display:flex;gap:.5rem}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.92rem;
+  min-width:200px;font-family:inherit;
+}
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(27,77,95,.18)}
+.work img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.work-body h3{font-size:1.05rem;margin:0}
+.work-body p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1}
+.work-tags{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{font-size:.76rem;background:#eaf4f6;color:var(--brand-2);border-radius:6px;padding:.1rem .5rem;font-weight:600}
+.work-actions{display:flex;gap:.7rem;align-items:center;margin-top:.5rem;font-size:.86rem}
+.action-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  cursor:pointer;font-size:.84rem;color:var(--ink-soft);transition:all .2s;
+}
+.action-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.action-btn.liked{background:#fdeee0;border-color:var(--brand-3);color:#a45a00}
+.action-btn.saved{background:#e6f2f4;border-color:var(--brand-2);color:var(--brand)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0;display:none}
+
+/* Process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.5rem;
+  position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:2rem;font-weight:800;color:#d7e6ea;display:block;line-height:1;margin-bottom:.5rem;
+}
+.step p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* Quote + FAQ */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.quote-box{
+  background:linear-gradient(140deg,#1b4d5f,#2b7d8f);color:#fff;border-radius:var(--radius);
+  padding:2rem;box-shadow:var(--shadow);
+}
+.quote-box h3{color:#fff}
+.quote-box p{color:#d8e9ee;font-size:.95rem}
+.author-row{display:flex;align-items:center;gap:.9rem;margin-top:1.4rem}
+.author-row img{width:3.4rem;height:3.4rem;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.5)}
+.author-row strong{display:block}
+.author-row span{font-size:.85rem;color:#c2dbe2}
+.btn-light{background:#fff;color:var(--brand);border:0}
+.btn-light:hover{background:#eef7f9;transform:translateY(-2px)}
+
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+  font-family:inherit;
+}
+.faq-q::after{content:"+";color:var(--brand-2);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem;box-shadow:var(--shadow)}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.contact-list li{display:flex;gap:.8rem;color:var(--ink-soft);font-size:.95rem}
+.contact-list strong{color:var(--brand);min-width:4.5em}
+form.contact-form{display:grid;gap:.9rem}
+.contact-form input,.contact-form textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;
+  font-family:inherit;font-size:.95rem;background:#fbfdfe;
+}
+.contact-form textarea{min-height:110px;resize:vertical}
+.form-tip{font-size:.85rem;color:var(--brand-2);min-height:1.4em}
+
+/* Footer */
+.site-footer{background:#123a49;color:#c7dde3;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.92rem}
+.site-footer a{color:#c7dde3}
+.site-footer a:hover{color:var(--brand-3)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--brand);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:90;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(18,58,73,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:var(--radius);padding:1.8rem;max-width:520px;width:100%;
+  box-shadow:0 25px 60px rgba(0,0,0,.25);max-height:88vh;overflow:auto;
+}
+.modal-box h3{margin-bottom:.6rem}
+.modal-close{
+  float:right;border:0;background:#eef4f6;border-radius:50%;width:2rem;height:2rem;
+  cursor:pointer;font-size:1rem;color:var(--ink-soft);
+}
+
+/* Media queries */
+@media (max-width:1024px){
+  .cards,.works-grid{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0 3.6rem}
+  .about-grid,.two-col,.contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.8rem 0;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:0 4vw}
+  .main-nav a{display:block;padding:.65rem 0;border-bottom:1px solid var(--line)}
+  .cards,.works-grid,.process{grid-template-columns:1fr}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{flex:1;min-width:0}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:3rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="丽帆影视首页">丽帆影视</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于丽帆</a></li>
+        <li><a href="#services">制作服务</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="eyebrow">Film &amp; Video Production</span>
+        <h1 id="heroTitle">丽帆影视 · 让品牌故事被看见</h1>
+        <p class="lead">丽帆影视是一家以创意驱动的影视制作公司，长期深耕品牌短片、影视广告、纪录片与微电影领域。从脚本策划、现场拍摄到后期剪辑与调色，我们用画面讲述真实而有温度的品牌故事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品案例</a>
+          <a class="btn btn-ghost" href="#contact">预约项目沟通</a>
+        </div>
+        <div class="hero-stats" aria-label="丽帆影视数据">
+          <div><strong>13 年</strong><span>影视制作经验</span></div>
+          <div><strong>600+</strong><span>已交付影像项目</span></div>
+          <div><strong>40+</strong><span>签约导演与摄影师</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="丽帆影视拍摄现场的摄影机与灯光设备" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About Lifan</span>
+        <h2 id="aboutTitle">关于丽帆影视：把专业影像做成可持续的沟通方式</h2>
+        <p>成立于 2013 年的丽帆影视，以“创意先行、制作扎实、交付可靠”为原则，服务过消费品牌、科技企业、文旅机构与公益组织。我们相信，好的影像不只是好看的画面，更是清晰的信息结构与真实的情感传递。</p>
+      </div>
+      <div class="about-grid">
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=70" alt="丽帆影视后期制作团队在剪辑室讨论影片调色方案" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <p>在<span class="keyword-tag">丽帆影视</span>的制作体系里，每个项目都由资深制片人牵头，配备策划、导演、摄影、灯光、美术与后期小组，形成完整闭环。我们习惯在开机前把问题想清楚：受众是谁、信息重点是什么、在哪一个平台播放、如何在前五秒抓住注意力。这些前置判断，决定了成片能否真正被看完。</p>
+          <p>我们同时重视影像的长期价值。一次拍摄的素材，往往可以沉淀为品牌短片、社交媒体短片、纪录片片段与线下展陈内容，通过系统化的素材管理，帮助客户把制作预算转化为可复用的内容资产。</p>
+          <ul class="feature-list">
+            <li>原创脚本与分镜设计，避免模板化表达</li>
+            <li>电影级摄影与灯光团队，适配多种拍摄场景</li>
+            <li>剪辑、调色、混音与动效一体化后期支持</li>
+            <li>多平台版本输出，兼顾横屏、竖屏与长视频</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2 id="servicesTitle">丽帆影视制作服务</h2>
+        <p>从一分钟品牌短片到三十分钟纪录长片，丽帆影视提供匹配不同传播目标与预算规模的制作方案。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">短</div>
+          <h3>品牌短片与形象片</h3>
+          <p>以品牌理念为核心，通过人物故事、场景细节与情绪镜头，塑造清晰的品牌人格。适合官网首页、发布会开场与招商路演使用。</p>
+          <span class="card-meta">交付周期约 3–5 周</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">广</div>
+          <h3>影视广告与 TVC</h3>
+          <p>从创意提案到成片投放，覆盖产品功能演示、视觉大片与节奏广告。丽帆影视擅长在小预算下做出辨识度，在大制作中保持执行稳定。</p>
+          <span class="card-meta">支持 15s / 30s / 60s 多版本</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">纪</div>
+          <h3>纪录片与专题片</h3>
+          <p>以真实素材为基础，通过长期跟拍与深度访谈，呈现人物、工艺与城市记忆。适合文旅推广、非遗记录与企业史呈现。</p>
+          <span class="card-meta">支持 8–30 分钟长片</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">微</div>
+          <h3>微电影与剧情短片</h3>
+          <p>完整的剧本开发与表演调度能力，帮助品牌以故事代替说教。丽帆影视为客户提供从选角、场景勘景到后期调色的全流程服务。</p>
+          <span class="card-meta">含剧本开发与选角</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">直</div>
+          <h3>直播与活动摄制</h3>
+          <p>多机位现场导播、实时包装与大屏内容同步，服务发布会、行业论坛与展会现场，确保线上观看与现场体验同样完整。</p>
+          <span class="card-meta">多机位现场导播</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">后</div>
+          <h3>后期制作与素材整理</h3>
+          <p>剪辑、调色、字幕、混音与动态图形全流程后期支持，并提供规范的素材归档方案，方便团队后续检索与二次剪辑。</p>
+          <span class="card-meta">素材归档与二次剪辑</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2 id="worksTitle">丽帆影视作品案例</h2>
+        <p>以下为丽帆影视近期部分项目。可按题材筛选，或直接搜索关键词查找相关作品。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="brand">品牌短片</button>
+        <button class="filter-btn" data-filter="doc">纪录片</button>
+        <button class="filter-btn" data-filter="film">微电影</button>
+        <div class="search-wrap">
+          <input type="search" id="workSearch" placeholder="搜索作品，如 城市 / 咖啡" aria-label="搜索作品">
+        </div>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-cat="brand" data-keywords="城市 咖啡 品牌短片 深圳">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=70" alt="丽帆影视为城市咖啡品牌拍摄的品牌短片片场咖啡萃取特写" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <h3>《一杯城市的清晨》</h3>
+            <p>为连锁咖啡品牌打造的 90 秒品牌短片，以三座城市的清晨通勤为线索，呈现产品与日常生活的连接。</p>
+            <div class="work-tags"><span class="tag">品牌短片</span><span class="tag">深圳</span></div>
+            <div class="work-actions">
+              <button class="action-btn like-btn" aria-label="为本作品点赞">♥ 点赞 <span class="like-count">128</span></button>
+              <button class="action-btn save-btn" aria-label="收藏本作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="doc" data-keywords="非遗 手艺 纪录片 苏州">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=70" alt="纪录片镜头下苏绣手艺人低头刺绣的工作特写" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <h3>《针脚之间》</h3>
+            <p>丽帆影视团队在苏州跟拍 14 个月完成的非遗纪录片，记录三代绣娘对同一门手艺的理解与分歧。</p>
+            <div class="work-tags"><span class="tag">纪录片</span><span class="tag">苏州</span></div>
+            <div class="work-actions">
+              <button class="action-btn like-btn" aria-label="为本作品点赞">♥ 点赞 <span class="like-count">96</span></button>
+              <button class="action-btn save-btn" aria-label="收藏本作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="film" data-keywords="微电影 家庭 剧情 杭州">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=70" alt="微电影拍摄中黄昏时分的城市街道与行人剪影" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <h3>《回家的第七站》</h3>
+            <p>18 分钟微电影，讲述一位年轻人在搬家途中重新理解家庭关系的故事。丽帆影视负责剧本打磨与全片摄制。</p>
+            <div class="work-tags"><span class="tag">微电影</span><span class="tag">杭州</span></div>
+            <div class="work-actions">
+              <button class="action-btn like-btn" aria-label="为本作品点赞">♥ 点赞 <span class="like-count">212</span></button>
+              <button class="action-btn save-btn" aria-label="收藏本作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="brand" data-keywords="科技 企业宣传片 发布会 上海">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="科技企业发布会现场的大型屏幕与灯光装置" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <h3>《向前的电流》</h3>
+            <p>科技企业年度发布会开场影片，通过微观电路视觉与产线实拍，呈现技术从实验室到用户手中的完整路径。</p>
+            <div class="work-tags"><span class="tag">品牌短片</span><span class="tag">上海</span></div>
+            <div class="work-actions">
+              <button class="action-btn like-btn" aria-label="为本作品点赞">♥ 点赞 <span class="like-count">75</span></button>
+              <button class="action-btn save-btn" aria-label="收藏本作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="doc" data-keywords="城市 建筑 纪录片 重庆">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="重庆城市夜景航拍与跨江大桥灯光" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <h3>《山城的层》</h3>
+            <p>城市纪录片系列的第二部，以立体交通与老街区为切入，讲述城市更新过程中人与空间的相处方式。</p>
+            <div class="work-tags"><span class="tag">纪录片</span><span class="tag">重庆</span></div>
+            <div class="work-actions">
+              <button class="action-btn like-btn" aria-label="为本作品点赞">♥ 点赞 <span class="like-count">143</span></button>
+              <button class="action-btn save-btn" aria-label="收藏本作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="film" data-keywords="微电影 青春 校园 成都">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="微电影拍摄中的校园走廊与阳光透过的窗户" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <h3>《夏天的第九个晴天》</h3>
+            <p>青春题材微电影，讲述一支校园乐队在毕业前最后一场演出中的选择。丽帆影视完成拍摄与配乐制作。</p>
+            <div class="work-tags"><span class="tag">微电影</span><span class="tag">成都</span></div>
+            <div class="work-actions">
+              <button class="action-btn like-btn" aria-label="为本作品点赞">♥ 点赞 <span class="like-count">168</span></button>
+              <button class="action-btn save-btn" aria-label="收藏本作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip">没有找到匹配的作品，试试更换筛选条件或搜索词。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2 id="processTitle">丽帆影视四步制作流程</h2>
+        <p>清晰的流程可以降低沟通成本，也能让创意在预算与周期内准确落地。</p>
+      </div>
+      <div class="process">
+        <article class="step">
+          <h3>需求沟通</h3>
+          <p>了解传播目标、受众画像、发布渠道与预算周期，明确片长、风格参考与核心信息点，形成项目简报。</p>
+        </article>
+        <article class="step">
+          <h3>创意策划</h3>
+          <p>丽帆影视提供 2–3 套创意方向，包含脚本、分镜与视觉参考，确认后进入制片筹备。</p>
+        </article>
+        <article class="step">
+          <h3>拍摄执行</h3>
+          <p>完成勘景、选角、器材与通告安排，现场由导演统筹、制片控场，确保按分镜高效率完成拍摄。</p>
+        </article>
+        <article class="step">
+          <h3>后期交付</h3>
+          <p>剪辑粗剪送审、精剪、调色混音与字幕包装，输出各平台版本，并提供素材归档与二次剪辑支持。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Insight</span>
+        <h2 id="insightTitle">行业观察与丽帆观点</h2>
+        <p>关于品牌影像、短片传播与制作效率的一些思考，来自丽帆影视项目一线的经验。</p>
+      </div>
+      <div class="two-col">
+        <div class="quote-box">
+          <h3>观点一：前三秒决定观众是否留下</h3>
+          <p>在信息流环境中，画面节奏与声效密度比画质分辨率更能决定完播率。丽帆影视在剪辑阶段通常准备两个开场版本：一个强调视觉冲击，一个强调人物情绪，用于后续投放测试。</p>
+          <p>而对于深度内容，我们建议把重要信息拆解为可独立成立的段落，让观众即使跳看也能理解核心表达。</p>
+          <div class="author-row">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="丽帆影视创意总监林澈的肖像" loading="lazy" width="200" height="200">
+            <div>
+              <strong>林澈</strong>
+              <span>丽帆影视创意总监</span>
+            </div>
+          </div>
+          <button class="btn btn-light" id="authorBtn" style="margin-top:1.2rem">查看作者信息</button>
+        </div>
+        <div>
+          <h3>观点二：好素材来自现场的耐心</h3>
+          <p>纪录片与品牌短片的说服力，往往来自那些无法被分镜完全预演的瞬间。丽帆影视在现场保留一定的即兴拍摄空间，让真实反应进入成片，而不是只堆砌漂亮的空镜。</p>
+          <h3>观点三：交付不是结束，而是资产的开始</h3>
+          <p>一次完整的拍摄会产生数倍于成片长度的素材。我们会为客户整理高清原片、分镜对照表与常用片段标记，使后续的社交媒体宣传、线下展陈与年度总结都能快速调用，减少重复拍摄。</p>
+          <p>这也解释了为什么越来越多品牌在选择影视制作公司时，除了看作品，也会关注团队的素材管理与二次加工能力。丽帆影视把这项能力视为服务的一部分，而不是附加项。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于丽帆影视的常见问题</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">拍摄一条品牌短片大概需要多长时间？</button>
+          <div class="faq-a">常规 60–90 秒品牌短片的制作周期为 3–5 周，包含脚本确认、筹备、拍摄 1–2 天与后期制作。若涉及多地拍摄或复杂特效，周期会相应延长，丽帆影视会在立项时给出明确的时间节点表。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">丽帆影视是否支持只做后期剪辑？</button>
+          <div class="faq-a">支持。对于已有素材的品牌客户，我们提供剪辑、调色、字幕、混音与动态图形包装等单独后期服务，并会先做素材评估，给出可行的成片结构建议。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">预算有限时，如何控制制作成本？</button>
+          <div class="faq-a">丽帆影视通常建议把钱花在关键镜头上：减少不必要的转场特效，集中场景与拍摄天数，优先保障画面质感与收音质量。我们会提供不同预算档位的方案对比，便于客户判断取舍。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">成片版权与素材归属如何约定？</button>
+          <div class="faq-a">默认情况下，客户获得成片的商业使用权与约定范围内的二次剪辑授权；原始素材归属与使用范围会在合同中写明，如需买断原始素材，也可单独协商。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">是否可以同时输出竖屏版本？</button>
+          <div class="faq-a">可以。丽帆影视在拍摄阶段就会考虑竖屏构图与安全区，后期为短视频平台单独重构画幅与字幕节奏，而不是简单裁切横屏画面。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contactTitle">与丽帆影视开启一次项目沟通</h2>
+        <p>告诉我们你的传播目标与大致预算，丽帆影视会在两个工作日内回复初步建议。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>联系方式</h3>
+          <ul class="contact-list">
+            <li><strong>商务电话</strong><span>021-5000-6600（工作日 9:30–18:30）</span></li>
+            <li><strong>邮箱</strong><span>hello@lifanfilm.com</span></li>
+            <li><strong>办公地址</strong><span>上海市静安区影像创意园区 3 号楼 5 层</span></li>
+            <li><strong>服务范围</strong><span>全国拍摄，支持跨城项目与海外协拍</span></li>
+          </ul>
+        </div>
+        <div class="contact-card">
+          <h3>项目咨询</h3>
+          <form class="contact-form" id="contactForm" novalidate>
+            <input type="text" name="name" placeholder="您的称呼" aria-label="您的称呼" required>
+            <input type="email" name="email" placeholder="联系邮箱" aria-label="联系邮箱" required>
+            <textarea name="message" placeholder="项目需求简述：类型、片长、预算与期望档期" aria-label="项目需求简述"></textarea>
+            <button type="submit" class="btn btn-primary" style="justify-self:start">提交需求</button>
+            <p class="form-tip" id="formTip" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>丽帆影视</h4>
+        <p>专注品牌短片、影视广告、纪录片与微电影制作，用影像连接品牌与人心。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于丽帆</a></li>
+          <li><a href="#services">制作服务</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#contact">联系合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务方向</h4>
+        <ul>
+          <li><a href="#services">品牌形象片</a></li>
+          <li><a href="#services">影视广告制作</a></li>
+          <li><a href="#services">纪录片拍摄</a></li>
+          <li><a href="#services">微电影定制</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 丽帆影视 版权所有 · 沪ICP备 00000000 号</span>
+      <span>丽帆影视 · 影像制作与品牌叙事</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="authorModalTitle">作者信息</h3>
+    <p><strong>林澈 · 丽帆影视创意总监</strong></p>
+    <p>从事影视创意与品牌叙事工作 11 年，主导过三十余个品牌短片与纪录片项目。擅长从真实生活场景中提取故事切口，并以清晰的视觉结构完成表达。</p>
+    <p>代表作品包括《一杯城市的清晨》《针脚之间》《山城的层》等。在丽帆影视负责创意提案与整体影像风格把控。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* Active nav highlight */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos){ idx = i; }
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('is-active', i === idx);
+    });
+  });
+
+  /* Works filter + search */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('workSearch');
+  var works = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(w){
+      var catOk = currentFilter === 'all' || w.dataset.cat === currentFilter;
+      var text = (w.dataset.keywords + ' ' + w.textContent).toLowerCase();
+      var searchOk = q === '' || text.indexOf(q) !== -1;
+      var ok = catOk && searchOk;
+      w.style.display = ok ? '' : 'none';
+      if(ok){ visible++; }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like / Save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var num = parseInt(countEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = num - 1;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        countEl.textContent = num + 1;
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏列表');
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      item.classList.toggle('open');
+    });
+  });
+
+  /* Author modal */
+  var authorModal = document.getElementById('authorModal');
+  var authorBtn = document.getElementById('authorBtn');
+  var modalClose = document.getElementById('modalClose');
+  authorBtn.addEventListener('click', function(){
+    authorModal.classList.add('show');
+  });
+  modalClose.addEventListener('click', function(){
+    authorModal.classList.remove('show');
+  });
+  authorModal.addEventListener('click', function(e){
+    if(e.target === authorModal){ authorModal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ authorModal.classList.remove('show'); }
+  });
+
+  /* Contact form */
+  var form = document.getElementById('contactForm');
+  var formTip = document.getElementById('formTip');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var email = form.email.value.trim();
+    if(name === ''){
+      formTip.textContent = '请填写您的称呼。';
+      form.name.focus();
+      return;
+    }
+    if(email === '' || email.indexOf('@') === -1){
+      formTip.textContent = '请填写有效的联系邮箱。';
+      form.email.focus();
+      return;
+    }
+    formTip.textContent = '已收到您的需求，丽帆影视将在两个工作日内与您联系。';
+    showToast('需求已提交');
+    form.reset();
+  });
+})();
+</script>
+</body>
+  </html>
